@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الخطة الاستراتيجية للنمو الرقمي - شركة DAZZ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            font-family: 'Cairo', sans-serif; 
+            background-color: #060913; 
+            color: #e2e8f0; 
+            overflow-x: hidden;
+        }
+
+        /* Ambient Glow & Sophisticated Animations */
+        @keyframes floatLogo {
+            0% { transform: translateY(0px) rotate(0deg) scale(1); }
+            50% { transform: translateY(-10px) rotate(1deg) scale(1.02); }
+            100% { transform: translateY(0px) rotate(0deg) scale(1); }
+        }
+
+        @keyframes pulseGlow {
+            0%, 100% { box-shadow: 0 0 15px rgba(59, 130, 246, 0.35), 0 0 5px rgba(59, 130, 246, 0.15); }
+            50% { box-shadow: 0 0 32px rgba(59, 130, 246, 0.7), 0 0 15px rgba(59, 130, 246, 0.3); }
+        }
+
+        @keyframes watermarkFloat {
+            0% { transform: translateY(0px) scale(1); }
+            50% { transform: translateY(-8px) scale(1.05); }
+            100% { transform: translateY(0px) scale(1); }
+        }
+
+        @keyframes borderGlow {
+            0%, 100% { border-color: rgba(59, 130, 246, 0.2); }
+            50% { border-color: rgba(245, 158, 11, 0.6); }
+        }
+
+        .animate-float-logo {
+            animation: floatLogo 5s ease-in-out infinite;
+        }
+
+        .animate-watermark {
+            animation: watermarkFloat 4s ease-in-out infinite, pulseGlow 3s ease-in-out infinite;
+        }
+
+        .card-glow {
+            border: 1px solid rgba(255, 255, 255, 0.03);
+            background: rgba(15, 23, 42, 0.65);
+            backdrop-filter: blur(16px);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .card-glow:hover {
+            transform: translateY(-8px) scale(1.015);
+            border-color: rgba(59, 130, 246, 0.45);
+            box-shadow: 0 20px 40px -15px rgba(59, 130, 246, 0.25);
+            background: rgba(15, 23, 42, 0.8);
+        }
+
+        .border-glowing {
+            animation: borderGlow 4s infinite;
+        }
+
+        /* Scroll Reveal motion styling */
+        .reveal {
+            opacity: 0;
+            transform: translateY(35px);
+            transition: all 0.9s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Logo Rounded Corner Curving styling */
+        .logo-curved {
+            border-radius: 1.5rem;
+            object-fit: cover;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Thin horizontal separator styling with elegant glow */
+        .separator-line {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.25), rgba(245, 158, 11, 0.25), transparent);
+            border: none;
+            margin-top: 4rem;
+            margin-bottom: 4rem;
+        }
+    </style>
+</head>
+<body class="relative min-h-screen selection:bg-blue-600 selection:text-white pb-20">
+
+    <!-- Glowing Watermark Widget (Floats at Bottom-Right, Interactive) -->
+    <a href="https://richline.sa/" target="_blank" rel="noopener noreferrer" 
+       class="fixed bottom-6 right-6 z-50 animate-watermark bg-[#0f172a] p-2 rounded-2xl flex items-center justify-center cursor-pointer transition-transform hover:scale-110 active:scale-95 border border-blue-500/50" 
+       title="زيارة Richline Agency">
+        <img src="https://i.ibb.co/9Q4yt1p/file.jpg" alt="Richline Watermark" class="w-12 h-12 rounded-xl object-cover">
+        <span class="absolute -top-1 -left-1 flex h-3 w-3">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-3 w-3 bg-blue-500"></span>
+        </span>
+    </a>
+
+    <!-- Top Ambient Lights (Creative Blue/Amber Gradient Glow) -->
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-[550px] bg-gradient-to-b from-blue-950/20 via-transparent to-transparent blur-3xl -z-10 pointer-events-none"></div>
+
+    <div class="max-w-6xl mx-auto px-4 py-8">
+        
+        <!-- Center-Aligned Header Section with Curved Pulsing Logo and Dedicated Badge -->
+        <header class="flex flex-col items-center text-center mb-16 relative reveal active">
+            <!-- Animated Curved Square Logo -->
+            <div class="relative group mb-6 inline-block">
+                <div class="absolute -inset-2 bg-gradient-to-r from-blue-600 to-amber-500 rounded-2xl blur opacity-30 group-hover:opacity-80 transition duration-1000 group-hover:duration-200"></div>
+                <img src="https://i.ibb.co/9Q4yt1p/file.jpg" alt="Richline Logo" class="logo-curved w-28 h-28 relative animate-float-logo shadow-2xl mx-auto">
+            </div>
+
+            <!-- Standardized Plan Number Badge -->
+            <div class="inline-flex items-center justify-center gap-2 bg-slate-900/95 border border-blue-500/40 rounded-xl px-5 py-2.5 text-sm font-extrabold text-blue-400 mb-6 tracking-wide shadow-[0_0_15px_rgba(59,130,246,0.15)]">
+                📁 رقم الخطة المرجعي: <span class="text-white bg-blue-950 px-2.5 py-0.5 rounded-md border border-blue-500/30 font-mono text-base">2231</span>
+            </div>
+            
+            <h1 class="text-3xl md:text-5xl lg:text-6xl font-black bg-clip-text text-transparent bg-gradient-to-r from-white via-slate-100 to-slate-400 leading-normal py-3 mb-4">
+                الخطة الاستراتيجية للنمو الرقمي والاستحواذ على السوق
+            </h1>
+            <p class="text-base md:text-lg text-slate-300 font-medium max-w-4xl mx-auto leading-relaxed">
+                مقدمة من <span class="text-white border-b-2 border-blue-500 pb-0.5 font-bold">Richline</span> لصالح <span class="text-amber-500 font-extrabold">شركة DAZZ للخدمات اللوجستية والتشغيلية</span>.
+            </p>
+            <div class="h-1 w-24 bg-gradient-to-r from-blue-500 to-amber-500 mx-auto mt-6 rounded-full"></div>
+        </header>
+
+        <!-- Executive Summary Section -->
+        <section class="mb-12 reveal">
+            <div class="card-glow rounded-3xl p-8 md:p-10 relative overflow-hidden border-glowing">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-blue-600/10 rounded-full filter blur-3xl pointer-events-none"></div>
+                <h2 class="text-xl md:text-2xl font-black text-white mb-4 flex items-center gap-3">
+                    <span class="text-blue-400 text-2xl">📝</span> نبذة تنفيذية
+                </h2>
+                <p class="text-slate-300 leading-relaxed text-sm md:text-base mb-4">
+                    تعمل شركة DAZZ في أحد أكثر القطاعات نمواً داخل المملكة العربية السعودية، حيث أصبح قطاع التجارة الإلكترونية والخدمات اللوجستية من القطاعات المحورية التي تعتمد عليها الشركات والمتاجر الإلكترونية لتحقيق النمو والتوسع وتحسين تجربة العملاء.
+                </p>
+                <p class="text-slate-300 leading-relaxed text-sm md:text-base mb-4">
+                    وفي ظل التنافس المتزايد بين المتاجر الإلكترونية، لم يعد دور الشركات اللوجستية مقتصراً على عمليات الشحن والتوصيل فقط، بل أصبح يمتد ليشمل إدارة الطلبات والتخزين والتجهيز وتحسين تجربة العميل النهائي وتقليل التكاليف التشغيلية ورفع كفاءة العمليات.
+                </p>
+                <p class="text-slate-300 leading-relaxed text-sm md:text-base">
+                    ومن هنا تأتي الفرصة الاستراتيجية لشركة DAZZ في بناء مكانة رائدة داخل السوق السعودي كشريك تشغيل متخصص للمتاجر الإلكترونية، وليس كشركة شحن تقليدية، وذلك من خلال الجمع بين الكفاءة التشغيلية والحضور الرقمي القوي والاستحواذ على العملاء المحتملين عبر محركات البحث والقنوات الإعلانية المختلفة.
+                </p>
+                <div class="mt-6 flex flex-wrap gap-4 text-xs font-bold">
+                    <span class="px-4 py-2 bg-blue-950/50 border border-blue-500/30 rounded-xl text-blue-300">⏱️ مدة التنفيذ: 6 أشهر</span>
+                    <span class="px-4 py-2 bg-amber-950/50 border border-amber-500/30 rounded-xl text-amber-400">🇸🇦 السوق المستهدف: المملكة العربية السعودية</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Separation Line 1 -->
+        <hr class="separator-line">
+
+        <!-- SWOT Analysis Section -->
+        <section class="mb-12 reveal">
+            <h2 class="text-2xl md:text-3xl font-black text-white mb-8 flex items-center gap-3">
+                <span class="text-amber-500">📊</span> تحليل SWOT الشامل
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Strengths -->
+                <div class="card-glow rounded-3xl p-6 md:p-8 border-t-4 border-t-emerald-500">
+                    <h3 class="text-emerald-400 font-extrabold text-lg mb-4 flex items-center gap-2">
+                        💪 نقاط القوة
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="p-4 bg-slate-900/40 rounded-2xl border border-slate-850">
+                            <h4 class="text-white font-bold text-sm mb-1">التخصص في قطاع التجارة الإلكترونية</h4>
+                            <p class="text-slate-400 text-xs md:text-sm leading-relaxed">تقدم الشركة حلولاً متخصصة للمتاجر الإلكترونية تشمل إدارة الطلبات والتخزين والتجهيز والتوصيل، وهو ما يمنحها ميزة تنافسية مقارنة بالشركات التي تعتمد على نموذج الشحن التقليدي.</p>
+                        </div>
+                        <div class="p-4 bg-slate-900/40 rounded-2xl border border-slate-850">
+                            <h4 class="text-white font-bold text-sm mb-1">المرونة التشغيلية</h4>
+                            <p class="text-slate-400 text-xs md:text-sm leading-relaxed">تمتلك الشركة القدرة على تصميم حلول تشغيلية تناسب احتياجات الأنشطة التجارية المختلفة باختلاف أحجامها ومتطلباتها.</p>
+                        </div>
+                        <div class="p-4 bg-slate-900/40 rounded-2xl border border-slate-850">
+                            <h4 class="text-white font-bold text-sm mb-1">تنوع الخدمات</h4>
+                            <p class="text-slate-400 text-xs md:text-sm leading-relaxed">تغطي خدمات الشركة مختلف مراحل سلسلة الإمداد بداية من التخزين وحتى تسليم الطلب للعميل النهائي.</p>
+                        </div>
+                        <div class="p-4 bg-slate-900/40 rounded-2xl border border-slate-850">
+                            <h4 class="text-white font-bold text-sm mb-1">القابلية للتوسع</h4>
+                            <p class="text-slate-400 text-xs md:text-sm leading-relaxed">يسمح نموذج العمل بالتوسع الجغرافي داخل المملكة واستهداف قطاعات جديدة دون الحاجة إلى تغييرات جوهرية في الهيكل التشغيلي.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Weaknesses -->
+                <div class="card-glow rounded-3xl p-6 md:p-8 border-t-4 border-t-rose-500">
+                    <h3 class="text-rose-400 font-extrabold text-lg mb-4 flex items-center gap-2">
+                        ⚠️ نقاط الضعف
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="p-4 bg-slate-900/40 rounded-2xl border border-slate-850">
+                            <h4 class="text-white font-bold text-sm mb-1">محدودية الظهور الرقمي</h4>
+                            <p class="text-slate-400 text-xs md:text-sm leading-relaxed">لا يزال الموقع لا يستحوذ على النسبة المستهدفة من الكلمات المفتاحية التجارية المرتبطة بالخدمات اللوجستية والتجارة الإلكترونية.</p>
+                        </div>
+                        <div class="p-4 bg-slate-900/40 rounded-2xl border border-slate-850">
+                            <h4 class="text-white font-bold text-sm mb-1">ضعف المحتوى المتخصص</h4>
+                            <p class="text-slate-400 text-xs md:text-sm leading-relaxed">وجود فرصة كبيرة لبناء مكتبة محتوى احترافية تستهدف احتياجات أصحاب المتاجر الإلكترونية.</p>
+                        </div>
+                        <div class="p-4 bg-slate-900/40 rounded-2xl border border-slate-850">
+                            <h4 class="text-white font-bold text-sm mb-1">محدودية بناء الثقة الرقمية</h4>
+                            <p class="text-slate-400 text-xs md:text-sm leading-relaxed">الحاجة إلى إبراز قصص النجاح والمؤشرات التشغيلية والنتائج المحققة للعملاء.</p>
+                        </div>
+                        <div class="p-4 bg-slate-900/40 rounded-2xl border border-slate-850">
+                            <h4 class="text-white font-bold text-sm mb-1">ضعف التغطية الجغرافية داخل محركات البحث</h4>
+                            <p class="text-slate-400 text-xs md:text-sm leading-relaxed">عدم وجود صفحات مخصصة تستهدف المدن والمناطق الرئيسية داخل المملكة.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-8">
+                <!-- Opportunities -->
+                <div class="card-glow rounded-3xl p-6 md:p-8 border-t-4 border-t-blue-500">
+                    <h3 class="text-blue-400 font-extrabold text-lg mb-4 flex items-center gap-2">
+                        🚀 الفرص
+                    </h3>
+                    <ul class="space-y-3 text-slate-300 text-sm md:text-base">
+                        <li class="flex items-start gap-2">
+                            <span class="text-blue-400 mt-1">•</span>
+                            <span>النمو المتسارع للتجارة الإلكترونية السعودية.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-blue-400 mt-1">•</span>
+                            <span>زيادة أعداد المتاجر الإلكترونية الجديدة.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-blue-400 mt-1">•</span>
+                            <span>ارتفاع الطلب على خدمات التخزين والتوصيل.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-blue-400 mt-1">•</span>
+                            <span>توسع قطاع التجارة السريعة.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-blue-400 mt-1">•</span>
+                            <span>زيادة اعتماد الشركات على مزودي الخدمات الخارجية.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-blue-400 mt-1">•</span>
+                            <span>ضعف المحتوى العربي المتخصص في الخدمات اللوجستية.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Threats -->
+                <div class="card-glow rounded-3xl p-6 md:p-8 border-t-4 border-t-amber-500">
+                    <h3 class="text-amber-400 font-extrabold text-lg mb-4 flex items-center gap-2">
+                        🛡️ التهديدات
+                    </h3>
+                    <ul class="space-y-3 text-slate-300 text-sm md:text-base">
+                        <li class="flex items-start gap-2">
+                            <span class="text-amber-500 mt-1">•</span>
+                            <span>المنافسة المباشرة من الشركات الكبرى.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-amber-500 mt-1">•</span>
+                            <span>المنافسة السعرية.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-amber-500 mt-1">•</span>
+                            <span>دخول شركات عالمية جديدة للسوق.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-amber-500 mt-1">•</span>
+                            <span>التطور المستمر للتقنيات التشغيلية.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-amber-500 mt-1">•</span>
+                            <span>ارتفاع تكاليف التشغيل والتوسع.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Separation Line 2 -->
+        <hr class="separator-line">
+
+        <!-- Competitor Analysis Section -->
+        <section class="mb-12 reveal">
+            <h2 class="text-2xl md:text-3xl font-black text-white mb-8 flex items-center gap-3">
+                <span class="text-blue-400">🕵️‍♂️</span> تحليل المنافسين في السوق السعودي
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- SMSA Express -->
+                <div class="card-glow rounded-3xl p-6 md:p-8 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-white font-extrabold text-lg mb-2 flex items-center gap-2">
+                            🏢 SMSA Express
+                        </h3>
+                        <p class="text-slate-400 text-xs md:text-sm leading-relaxed mb-4">
+                            تمتلك انتشاراً واسعاً داخل المملكة وتتمتع بقاعدة عملاء كبيرة وثقة مرتفعة في السوق، إلا أن تركيزها الأكبر لا يزال موجهاً نحو خدمات الشحن التقليدية.
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
+                            <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800">
+                                <h4 class="text-emerald-400 text-xs font-bold mb-1">🟢 نقاط القوة</h4>
+                                <p class="text-slate-300 text-[11px] md:text-xs">انتشار جغرافي واسع، علامة تجارية قوية، خبرة طويلة، بنية تشغيلية ضخمة.</p>
+                            </div>
+                            <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800">
+                                <h4 class="text-rose-400 text-xs font-bold mb-1">🔴 نقاط الضعف</h4>
+                                <p class="text-slate-300 text-[11px] md:text-xs">محدودية المرونة التشغيلية، بطء تطوير الخدمات المتخصصة، ضعف المحتوى التوعوي والتثقيفي.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-3 bg-blue-950/40 rounded-xl border border-blue-900/30 text-xs">
+                        <strong class="text-blue-400 block mb-1">💡 الفرصة المتاحة لـ DAZZ:</strong>
+                        <span class="text-slate-300">التركيز على التخصص والمرونة وسرعة الاستجابة واحتياجات التجارة الإلكترونية.</span>
+                    </div>
+                </div>
+
+                <!-- iMile -->
+                <div class="card-glow rounded-3xl p-6 md:p-8 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-white font-extrabold text-lg mb-2 flex items-center gap-2">
+                            🤖 iMile
+                        </h3>
+                        <p class="text-slate-400 text-xs md:text-sm leading-relaxed mb-4">
+                            تعتمد بشكل كبير على التكنولوجيا والتكاملات الرقمية.
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
+                            <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800">
+                                <h4 class="text-emerald-400 text-xs font-bold mb-1">🟢 نقاط القوة</h4>
+                                <p class="text-slate-300 text-[11px] md:text-xs">أنظمة تقنية متطورة، حلول رقمية حديثة، سرعة في التطوير.</p>
+                            </div>
+                            <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800">
+                                <h4 class="text-rose-400 text-xs font-bold mb-1">🔴 نقاط الضعف</h4>
+                                <p class="text-slate-300 text-[11px] md:text-xs">محدودية بناء العلاقات مقارنة بالمنافسين التقليديين، فرصة أكبر لبناء سلطة رقمية منافسة.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-3 bg-blue-950/40 rounded-xl border border-blue-900/30 text-xs">
+                        <strong class="text-blue-400 block mb-1">💡 الفرصة المتاحة لـ DAZZ:</strong>
+                        <span class="text-slate-300">الاستحواذ على المحتوى العربي المتخصص وبناء الثقة السوقية.</span>
+                    </div>
+                </div>
+
+                <!-- Naqel Express -->
+                <div class="card-glow rounded-3xl p-6 md:p-8 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-white font-extrabold text-lg mb-2 flex items-center gap-2">
+                            🚛 Naqel Express
+                        </h3>
+                        <p class="text-slate-400 text-xs md:text-sm leading-relaxed mb-4">
+                            من أكبر مزودي الخدمات اللوجستية في المنطقة.
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
+                            <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800">
+                                <h4 class="text-emerald-400 text-xs font-bold mb-1">🟢 نقاط القوة</h4>
+                                <p class="text-slate-300 text-[11px] md:text-xs">إمكانيات تشغيلية ضخمة، انتشار واسع، خبرة كبيرة.</p>
+                            </div>
+                            <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800">
+                                <h4 class="text-rose-400 text-xs font-bold mb-1">🔴 نقاط الضعف</h4>
+                                <p class="text-slate-300 text-[11px] md:text-xs">بطء اتخاذ القرار، محدودية المرونة.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-3 bg-blue-950/40 rounded-xl border border-blue-900/30 text-xs">
+                        <strong class="text-blue-400 block mb-1">💡 الفرصة المتاحة لـ DAZZ:</strong>
+                        <span class="text-slate-300">تقديم تجربة أكثر مرونة وتخصصاً.</span>
+                    </div>
+                </div>
+
+                <!-- Aymakan -->
+                <div class="card-glow rounded-3xl p-6 md:p-8 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-white font-extrabold text-lg mb-2 flex items-center gap-2">
+                            ⚡ Aymakan
+                        </h3>
+                        <p class="text-slate-400 text-xs md:text-sm leading-relaxed mb-4">
+                            من أبرز الشركات التي تستهدف قطاع التجارة الإلكترونية.
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
+                            <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800">
+                                <h4 class="text-emerald-400 text-xs font-bold mb-1">🟢 نقاط القوة</h4>
+                                <p class="text-slate-300 text-[11px] md:text-xs">تركيز مباشر على المتاجر الإلكترونية، مرونة تشغيلية عالية، حلول تقنية متطورة.</p>
+                            </div>
+                            <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800">
+                                <h4 class="text-rose-400 text-xs font-bold mb-1">🔴 نقاط الضعف</h4>
+                                <p class="text-slate-300 text-[11px] md:text-xs">انتشار محدود مقارنة بالشركات الكبرى، موارد أقل من المنافسين الكبار.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-3 bg-blue-950/40 rounded-xl border border-blue-900/30 text-xs">
+                        <strong class="text-blue-400 block mb-1">💡 الفرصة المتاحة لـ DAZZ:</strong>
+                        <span class="text-slate-300">التوسع الرقمي وبناء ثقة أقوى داخل محركات البحث.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Separation Line 3 -->
+        <hr class="separator-line">
+
+        <!-- General Strategy Section -->
+        <section class="mb-12 reveal">
+            <h2 class="text-2xl md:text-3xl font-black text-white mb-8 flex items-center gap-3">
+                <span class="text-amber-500">🎯</span> الاستراتيجية العامة
+            </h2>
+            <p class="text-slate-300 leading-relaxed text-sm md:text-base mb-6">
+                تعتمد الخطة على أربعة محاور رئيسية يتم تنفيذها بشكل متوازٍ خلال مدة المشروع:
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="p-5 bg-slate-900/50 rounded-2xl border border-slate-800 hover:border-blue-500/30 transition-all text-center">
+                    <span class="text-3xl block mb-2">📌</span>
+                    <h4 class="text-white font-bold text-sm">الترتيب في نتائج البحث</h4>
+                </div>
+                <div class="p-5 bg-slate-900/50 rounded-2xl border border-slate-800 hover:border-blue-500/30 transition-all text-center">
+                    <span class="text-3xl block mb-2">🤝</span>
+                    <h4 class="text-white font-bold text-sm">بناء الثقة الرقمية</h4>
+                </div>
+                <div class="p-5 bg-slate-900/50 rounded-2xl border border-slate-800 hover:border-blue-500/30 transition-all text-center">
+                    <span class="text-3xl block mb-2">💎</span>
+                    <h4 class="text-white font-bold text-sm">تعزيز الثقة بالعلامة التجارية</h4>
+                </div>
+                <div class="p-5 bg-slate-900/50 rounded-2xl border border-slate-800 hover:border-blue-500/30 transition-all text-center">
+                    <span class="text-3xl block mb-2">⚡</span>
+                    <h4 class="text-white font-bold text-sm">توليد العملاء المحتملين(Leads) المؤهلين</h4>
+                </div>
+            </div>
+        </section>
+
+        <!-- Separation Line 4 -->
+        <hr class="separator-line">
+
+        <!-- SEO Strategy Section -->
+        <section class="mb-12 reveal">
+            <h2 class="text-2xl md:text-3xl font-black text-white mb-8 flex items-center gap-3">
+                <span class="text-blue-400">🕵️‍♂️</span> استراتيجية تحسين محركات البحث (SEO)
+            </h2>
+            <p class="text-slate-300 leading-relaxed text-sm md:text-base mb-8">
+                تهدف استراتيجية تحسين محركات البحث إلى بناء حضور قوي ومستدام داخل نتائج البحث بما يضمن الوصول إلى العملاء المحتملين في مختلف مراحل اتخاذ القرار.
+            </p>
+
+            <div class="space-y-8">
+                <!-- Tech SEO -->
+                <div class="card-glow rounded-3xl p-6 md:p-8">
+                    <h3 class="text-blue-400 font-extrabold text-lg mb-4 flex items-center gap-2">🛠️ التحسينات التقنية</h3>
+                    <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 text-xs md:text-sm text-slate-300">
+                        <li>• مراجعة شاملة للبنية التقنية للموقع.</li>
+                        <li>• تحسين سرعة التحميل.</li>
+                        <li>• تحسين تجربة المستخدم.</li>
+                        <li>• معالجة أخطاء الفهرسة.</li>
+                        <li>• تحسين ملفات Sitemap.</li>
+                        <li>• تحسين ملفات Robots.</li>
+                        <li>• تحسين بنية الروابط الداخلية.</li>
+                        <li>• معالجة المحتوى المكرر.</li>
+                        <li>• تطبيق البيانات المنظمة (Schema).</li>
+                        <li>• تحسين مؤشرات Core Web Vitals.</li>
+                        <li>• تحسين تجربة التصفح عبر الهواتف الذكية.</li>
+                        <li>• تحسين كفاءة الزحف والأرشفة.</li>
+                    </ul>
+                </div>
+
+                <!-- On-Page Optimization -->
+                <div class="card-glow rounded-3xl p-6 md:p-8">
+                    <h3 class="text-blue-400 font-extrabold text-lg mb-4 flex items-center gap-2">📝 تحسين الصفحات الحالية</h3>
+                    <ul class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs md:text-sm text-slate-300">
+                        <li>• إعادة صياغة العناوين الرئيسية.</li>
+                        <li>• تحسين العناوين الفرعية.</li>
+                        <li>• تحسين الأوصاف التعريفية.</li>
+                        <li>• تحسين توزيع الكلمات المفتاحية.</li>
+                        <li>• تطوير المحتوى الحالي.</li>
+                        <li>• تحسين عناصر التحويل (CTAs).</li>
+                        <li>• تحسين الصور والنصوص البديلة.</li>
+                        <li>• تعزيز الترابط الداخلي بين الصفحات.</li>
+                    </ul>
+                </div>
+
+                <!-- Service Pages and Cities -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="card-glow rounded-3xl p-6 md:p-8">
+                        <h3 class="text-amber-400 font-extrabold text-lg mb-4 flex items-center gap-2">📦 إنشاء صفحات الخدمات</h3>
+                        <p class="text-slate-400 text-xs md:text-sm mb-4">سيتم إنشاء صفحات متخصصة تستهدف الكلمات التجارية ذات النية الشرائية المرتفعة:</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-slate-300">
+                            <div>• خدمات التخزين.</div>
+                            <div>• إدارة الطلبات.</div>
+                            <div>• تنفيذ الطلبات.</div>
+                            <div>• خدمات التوصيل السريع.</div>
+                            <div>• خدمات التوصيل في نفس اليوم.</div>
+                            <div>• حلول الميل الأخير.</div>
+                            <div>• إدارة المخزون.</div>
+                            <div>• الخدمات اللوجستية للتجارة الإلكترونية.</div>
+                            <div>• خدمات تجهيز الطلبات.</div>
+                            <div>• حلول المستودعات الذكية.</div>
+                        </div>
+                    </div>
+
+                    <div class="card-glow rounded-3xl p-6 md:p-8">
+                        <h3 class="text-amber-400 font-extrabold text-lg mb-4 flex items-center gap-2">📍 إنشاء صفحات المدن</h3>
+                        <p class="text-slate-400 text-xs md:text-sm mb-4">استهداف المدن الرئيسية وتخصيص صفحة مستقلة لكل مدينة وربطها بالخدمات:</p>
+                        <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-xs text-slate-300 text-center">
+                            <span class="p-2 bg-slate-900/60 rounded-xl">الرياض</span>
+                            <span class="p-2 bg-slate-900/60 rounded-xl">جدة</span>
+                            <span class="p-2 bg-slate-900/60 rounded-xl">الدمام</span>
+                            <span class="p-2 bg-slate-900/60 rounded-xl">الخبر</span>
+                            <span class="p-2 bg-slate-900/60 rounded-xl">مكة المكرمة</span>
+                            <span class="p-2 bg-slate-900/60 rounded-xl">المدينة المنورة</span>
+                            <span class="p-2 bg-slate-900/60 rounded-xl">الطائف</span>
+                            <span class="p-2 bg-slate-900/60 rounded-xl">القصيم</span>
+                            <span class="p-2 bg-slate-900/60 rounded-xl">أبها</span>
+                            <span class="p-2 bg-slate-900/60 rounded-xl">تبوك</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sectors and Portals -->
+                <div class="card-glow rounded-3xl p-6 md:p-8">
+                    <h3 class="text-emerald-400 font-extrabold text-lg mb-4 flex items-center gap-2">⚙️ إنشاء صفحات القطاعات</h3>
+                    <p class="text-slate-400 text-xs md:text-sm mb-4">استهداف القطاعات الأكثر احتياجاً للخدمات اللوجستية:</p>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
+                        <div class="p-3 bg-slate-900/80 rounded-xl border border-slate-800 text-xs text-slate-300 font-bold">قطاع الأزياء</div>
+                        <div class="p-3 bg-slate-900/80 rounded-xl border border-slate-800 text-xs text-slate-300 font-bold">قطاع العطور</div>
+                        <div class="p-3 bg-slate-900/80 rounded-xl border border-slate-800 text-xs text-slate-300 font-bold">قطاع مستحضرات التجميل</div>
+                        <div class="p-3 bg-slate-900/80 rounded-xl border border-slate-800 text-xs text-slate-300 font-bold">قطاع الأغذية والمشروبات</div>
+                        <div class="p-3 bg-slate-900/80 rounded-xl border border-slate-800 text-xs text-slate-300 font-bold">قطاع الإلكترونيات</div>
+                        <div class="p-3 bg-slate-900/80 rounded-xl border border-slate-800 text-xs text-slate-300 font-bold">قطاع المكملات الغذائية</div>
+                        <div class="p-3 bg-slate-900/80 rounded-xl border border-slate-800 text-xs text-slate-300 font-bold">قطاع المنتجات المنزلية</div>
+                        <div class="p-3 bg-slate-900/80 rounded-xl border border-slate-800 text-xs text-slate-300 font-bold">قطاع الهدايا</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Separation Line 5 -->
+        <hr class="separator-line">
+
+        <!-- Content Strategy & Digital Trust Section -->
+        <section class="mb-12 reveal">
+            <h2 class="text-2xl md:text-3xl font-black text-white mb-8 flex items-center gap-3">
+                <span class="text-amber-500">📚</span> استراتيجية المحتوى وبناء الثقة
+            </h2>
+            <p class="text-slate-300 leading-relaxed text-sm md:text-base mb-8">
+                سيتم إنشاء منظومة محتوى متخصصة تستهدف جميع مراحل رحلة العميل لتوليد الثقة وتحويل المرضى/العملاء بنجاح.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <!-- Awareness -->
+                <div class="p-5 bg-slate-900/60 rounded-2xl border border-slate-800">
+                    <h3 class="text-blue-400 font-bold text-sm md:text-base mb-3 flex items-center gap-2">💡 محتوى الوعي:</h3>
+                    <ul class="text-xs md:text-sm text-slate-300 space-y-2">
+                        <li>• أهمية الخدمات اللوجستية.</li>
+                        <li>• إدارة المخزون.</li>
+                        <li>• تقليل المرتجعات.</li>
+                        <li>• تحسين تجربة العملاء.</li>
+                        <li>• رفع كفاءة العمليات.</li>
+                    </ul>
+                </div>
+                <!-- Comparison -->
+                <div class="p-5 bg-slate-900/60 rounded-2xl border border-slate-800">
+                    <h3 class="text-amber-500 font-bold text-sm md:text-base mb-3 flex items-center gap-2">⚖️ محتوى المقارنة:</h3>
+                    <ul class="text-xs md:text-sm text-slate-300 space-y-2">
+                        <li>• مقارنة بين إدارة الطلبات داخلياً وخارجياً.</li>
+                        <li>• مقارنة بين أنواع التخزين المختلفة.</li>
+                        <li>• مقارنة بين الحلول اللوجستية المتاحة.</li>
+                    </ul>
+                </div>
+                <!-- Purchase Decision -->
+                <div class="p-5 bg-slate-900/60 rounded-2xl border border-slate-800">
+                    <h3 class="text-emerald-400 font-bold text-sm md:text-base mb-3 flex items-center gap-2">🛒 محتوى القرار الشرائي:</h3>
+                    <ul class="text-xs md:text-sm text-slate-300 space-y-2">
+                        <li>• أفضل شركة خدمات لوجستية.</li>
+                        <li>• تكلفة إدارة الطلبات.</li>
+                        <li>• تكلفة التخزين.</li>
+                        <li>• كيفية اختيار شريك لوجستي.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card-glow rounded-3xl p-6 md:p-8">
+                <h3 class="text-white font-extrabold text-lg mb-4 flex items-center gap-2">🤝 بناء الثقة الرقمية</h3>
+                <p class="text-slate-400 text-xs md:text-sm mb-4">العمل على تعزيز قوة الموقع وموثوقيته عبر:</p>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-4 text-center">
+                    <div class="p-3 bg-slate-900/40 rounded-xl border border-slate-850 text-xs text-slate-300">بناء روابط خارجية عالية الجودة</div>
+                    <div class="p-3 bg-slate-900/40 rounded-xl border border-slate-850 text-xs text-slate-300">النشر في المواقع المتخصصة</div>
+                    <div class="p-3 bg-slate-900/40 rounded-xl border border-slate-850 text-xs text-slate-300">الأدلة التجارية</div>
+                    <div class="p-3 bg-slate-900/40 rounded-xl border border-slate-850 text-xs text-slate-300">المواقع الإخبارية</div>
+                    <div class="p-3 bg-slate-900/40 rounded-xl border border-slate-850 text-xs text-slate-300">مواقع التجارة الإلكترونية</div>
+                    <div class="p-3 bg-slate-900/40 rounded-xl border border-slate-850 text-xs text-slate-300">مواقع الأعمال وريادة الأعمال</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Separation Line 6 -->
+        <hr class="separator-line">
+
+        <!-- Paid Ads Campaigns Section -->
+        <section class="mb-12 reveal">
+            <h2 class="text-2xl md:text-3xl font-black text-white mb-8 flex items-center gap-3">
+                <span class="text-blue-400">📣</span> استراتيجية الحملات الإعلانية الممولة
+            </h2>
+            <p class="text-slate-300 leading-relaxed text-sm md:text-base mb-8">
+                تهدف الحملات إلى استهدف أصحاب القرار والشركات الباحثة عن حلول تشغيلية ولوجستية متخصصة.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Search Ads -->
+                <div class="card-glow rounded-3xl p-6 md:p-8 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-white font-extrabold text-lg mb-4 flex items-center gap-2">🔍 حملات البحث</h3>
+                        <p class="text-slate-400 text-xs md:text-sm mb-4">استهداف الباحثين الفعليين في محركات البحث عن:</p>
+                        <ul class="text-slate-300 text-xs md:text-sm space-y-2 mb-4">
+                            <li>• شركة خدمات لوجستية</li>
+                            <li>• شركة تنفيذ طلبات</li>
+                            <li>• شركة إدارة طلبات</li>
+                            <li>• خدمات التخزين</li>
+                            <li>• خدمات التوصيل السريع</li>
+                            <li>• شركة توصيل للمتاجر الإلكترونية</li>
+                            <li>• حلول لوجستية للتجارة الإلكترونية</li>
+                            <li>• خدمات الميل الأخير</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Performance Max -->
+                <div class="card-glow rounded-3xl p-6 md:p-8 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-amber-500 font-extrabold text-lg mb-4 flex items-center gap-2">🚀 حملات (performance max) الأداء القصوى</h3>
+                        <p class="text-slate-400 text-xs md:text-sm mb-4">للوصول إلى العملاء المحتملين وتغطية كامل القنوات الإعلانية:</p>
+                        <div class="grid grid-cols-2 gap-2 text-xs text-slate-300 mb-4">
+                            <span class="p-2 bg-slate-900/60 rounded-xl text-center">نتائج البحث</span>
+                            <span class="p-2 bg-slate-900/60 rounded-xl text-center">الشبكة الإعلانية</span>
+                            <span class="p-2 bg-slate-900/60 rounded-xl text-center">يوتيوب</span>
+                            <span class="p-2 bg-slate-900/60 rounded-xl text-center">الخرائط</span>
+                            <span class="p-2 bg-slate-900/60 rounded-xl text-center col-span-2">البريد الإلكتروني</span>
+                        </div>
+                        <p class="text-slate-400 text-xs md:text-sm leading-relaxed">مع الاعتماد على بيانات التحويل الفعلية لتحسين الأداء بشكل مستمر.</p>
+                    </div>
+                </div>
+
+                <!-- Retargeting -->
+                <div class="card-glow rounded-3xl p-6 md:p-8">
+                    <h3 class="text-emerald-400 font-extrabold text-lg mb-4 flex items-center gap-2">🔄 حملات إعادة الاستهداف</h3>
+                    <p class="text-slate-400 text-xs md:text-sm mb-4">استهداف الشرائح التي أبدت اهتماماً مسبقاً لإقناعها وتأهيلها للتحويل:</p>
+                    <ul class="text-slate-300 text-xs md:text-sm space-y-2">
+                        <li>• زوار الموقع بالكامل.</li>
+                        <li>• زوار صفحات الخدمات المخصصة.</li>
+                        <li>• زوار صفحات التواصل وحجز الاجتماعات.</li>
+                        <li>• مشاهدي الفيديوهات الإعلانية والتثقيفية.</li>
+                        <li>• العملاء المحتملين غير المكتملين (الذين بدأوا بالتواصل ولم يتموا).</li>
+                    </ul>
+                </div>
+
+                <!-- Brand Building -->
+                <div class="card-glow rounded-3xl p-6 md:p-8">
+                    <h3 class="text-blue-400 font-extrabold text-lg mb-4 flex items-center gap-2">💎 حملات بناء العلامة التجارية</h3>
+                    <p class="text-slate-400 text-xs md:text-sm mb-4">التركيز على إبراز المزايا التنافسية وبناء المصداقية عبر تسليط الضوء على:</p>
+                    <ul class="text-slate-300 text-xs md:text-sm space-y-2">
+                        <li>• سرعة تنفيذ الطلبيات والشحن.</li>
+                        <li>• كفاءة العمليات والمستودعات الذكية.</li>
+                        <li>• مؤشرات الأداء والدقة التشغيلية للشركة.</li>
+                        <li>• قصص النجاح مع المتاجر والشركاء الحاليين.</li>
+                        <li>• رضا العملاء والمراجعات الإيجابية.</li>
+                        <li>• المزايا التنافسية الملموسة.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Separation Line 7 -->
+        <hr class="separator-line">
+
+        <!-- Target Outcomes Section -->
+        <section class="mb-12 reveal">
+            <div class="card-glow rounded-3xl p-8 md:p-10 relative overflow-hidden border-glowing">
+                <div class="absolute bottom-0 left-0 w-64 h-64 bg-amber-600/10 rounded-full filter blur-3xl pointer-events-none"></div>
+                <h2 class="text-xl md:text-2xl font-black text-white mb-6 flex items-center gap-3">
+                    <span class="text-amber-500 text-2xl">🎯</span> النتائج المستهدفة
+                </h2>
+                <p class="text-slate-300 leading-relaxed text-sm md:text-base mb-6">
+                    تسعى الخطة الاستراتيجية خلال فترة التنفيذ (6 أشهر) إلى تحقيق المخرجات والنتائج التالية:
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+                    <div class="p-4 bg-slate-900/60 rounded-xl border border-slate-850 text-center">
+                        <span class="text-blue-400 text-xl block mb-1">📈</span>
+                        <p class="text-slate-200 text-xs font-bold">زيادة الظهور في نتائج البحث</p>
+                    </div>
+                    <div class="p-4 bg-slate-900/60 rounded-xl border border-slate-850 text-center">
+                        <span class="text-blue-400 text-xl block mb-1">🔑</span>
+                        <p class="text-slate-200 text-xs font-bold">رفع عدد الكلمات المفتاحية المتصدرة</p>
+                    </div>
+                    <div class="p-4 bg-slate-900/60 rounded-xl border border-slate-850 text-center">
+                        <span class="text-blue-400 text-xl block mb-1">👥</span>
+                        <p class="text-slate-200 text-xs font-bold">زيادة عدد الزيارات المؤهلة</p>
+                    </div>
+                    <div class="p-4 bg-slate-900/60 rounded-xl border border-slate-850 text-center">
+                        <span class="text-blue-400 text-xl block mb-1">💼</span>
+                        <p class="text-slate-200 text-xs font-bold">زيادة العملاء المحتملين</p>
+                    </div>
+                    <div class="p-4 bg-slate-900/60 rounded-xl border border-slate-850 text-center">
+                        <span class="text-blue-400 text-xl block mb-1">⚙️</span>
+                        <p class="text-slate-200 text-xs font-bold">تحسين معدلات التحويل</p>
+                    </div>
+                    <div class="p-4 bg-slate-900/60 rounded-xl border border-slate-850 text-center">
+                        <span class="text-blue-400 text-xl block mb-1">💰</span>
+                        <p class="text-slate-200 text-xs font-bold">خفض تكلفة الحصول على العميل</p>
+                    </div>
+                    <div class="p-4 bg-slate-900/60 rounded-xl border border-slate-850 text-center col-span-1 sm:col-span-2 md:col-span-3">
+                        <span class="text-amber-500 text-xl block mb-1">👑</span>
+                        <p class="text-slate-200 text-xs font-bold">تعزيز الحصة السوقية الرقمية وترسيخ مكانة DAZZ كشريك لوجستي متخصص في التجارة الإلكترونية داخل المملكة العربية السعودية</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Concluding Statement Block -->
+        <section class="mb-16 reveal">
+            <div class="relative rounded-3xl p-8 md:p-12 overflow-hidden bg-gradient-to-r from-slate-900 via-blue-950/20 to-slate-900 border border-blue-500/30">
+                <div class="absolute -right-20 -top-20 w-60 h-60 bg-blue-600/10 rounded-full filter blur-3xl pointer-events-none"></div>
+                <div class="absolute -left-20 -bottom-20 w-60 h-60 bg-amber-500/10 rounded-full filter blur-3xl pointer-events-none"></div>
+                
+                <h2 class="text-xl md:text-2xl font-extrabold text-white text-center mb-6">🚀 الخلاصة والرؤية المستهدفة</h2>
+                <p class="text-slate-300 leading-relaxed text-sm md:text-base max-w-4xl mx-auto mb-8 text-center">
+                    الهدف النهائي من هذه الاستراتيجية هو بناء حضور رقمي قوي لشركة DAZZ، يقلل من تكاليف الاستحواذ على العملاء، ويضمن تدفقاً مستمراً من الشراكات مع المتاجر الإلكترونية لتوطين الهوية الرقمية للشركة كشريك تشغيل رائد بالمملكة.
+                </p>
+
+                <!-- Centered Bottom Animated Logo -->
+                <div class="text-center relative">
+                    <img src="https://i.ibb.co/9Q4yt1p/file.jpg" alt="Richline Agency Logo" class="logo-curved w-20 h-20 mx-auto mb-4 hover:scale-110 transition-transform duration-300 shadow-md">
+                    <p class="text-xs text-slate-500">تم التخطيط والتطوير الرقمي بواسطة خبراء الهوية الرقمية لدى Richline</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="mt-20 border-t border-slate-900 py-8 text-center text-slate-500 text-xs">
+        <p class="mb-2">جميع الحقوق محفوظة لدى <span class="text-slate-300 font-bold">richline agency</span> &copy; 2026</p>
+        <p>التخطيط الرقمي الاستراتيجي وتطوير الهوية والحلول البرمجية المتكاملة للشركات والجهات الكبرى</p>
+    </footer>
+
+    <!-- Reveal on Scroll Script -->
+    <script>
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 100;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+
+        window.addEventListener("scroll", reveal);
+        window.addEventListener("load", reveal);
+    </script>
+</body>
+</html>
